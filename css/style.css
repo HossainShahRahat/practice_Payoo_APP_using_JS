@@ -1,0 +1,16 @@
+.bangroundRoundImage{
+    display: flex;
+    justify-content: space-between;
+    margin: 193px auto;
+    z-index: -1;
+}
+
+.bangroundGroupImage{
+    display: flex;
+    position: absolute;
+    justify-content: space-between;
+    margin: 0 auto;
+    top: 230px;
+    left: 170px;
+    z-index: 1;
+}
